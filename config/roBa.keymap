@@ -204,9 +204,9 @@
 
         MOUSE4 {
             bindings = <
-&trans  &trans  &trans  &mkp MB4  &mkp MB5                      &trans  &msc SCRL_LEFT  &trans          &msc SCRL_RIGHT  &trans
-&trans  &trans  &trans  &mkp MB1  &mkp MB2  &trans      &trans  &trans  &mkp MB1        &scroll_tap 5 MB3  &mkp MB2         &trans
-&trans  &trans  &trans  &trans    &trans    &trans      &trans  &trans  &trans          &msc SCRL_DOWN  &trans           &trans
+&trans  &trans  &trans  &trans  &trans                      &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &mkp MB1        &scroll_tap 5 MB3  &mkp MB2         &trans
+&trans  &trans  &trans  &trans    &trans    &trans      &trans  &trans  &trans          &trans  &trans           &trans
 &trans  &trans  &trans  &trans    &trans    &trans      &trans  &trans                                                   &trans
             >;
 

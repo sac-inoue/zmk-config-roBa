@@ -152,7 +152,7 @@
             compatible = "zmk,behavior-sensor-rotate";
             label = "ENCODER_SCROLL";
             #sensor-binding-cells = <0>;
-            bindings = <&msc SCRL_DOWN>, <&msc SCRL_UP>;
+            bindings = <&msc MOVE_Y(-80)>, <&msc MOVE_Y(80)>;
             tap-ms = <20>;
         };
     };

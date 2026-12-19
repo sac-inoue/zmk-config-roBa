@@ -1,0 +1,4 @@
+# ZMK main workflowの互換チェック用（v0.3-branchにはこのシンボルがない）
+config ZMK_BOARD_COMPAT
+    bool
+    default y
